@@ -1,0 +1,139 @@
+# Transcript de ModelSim-Altera 10.1d (Quartus II 13.1) - ejecutado con: do sim/run_modelsim.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling package pkg_mcu
+# -- Compiling package body pkg_mcu
+# -- Loading package pkg_mcu
+# -- Compiling entity reset_sync
+# -- Compiling architecture behave of reset_sync
+# -- Compiling entity GeneradorEnable
+# -- Compiling architecture behave of GeneradorEnable
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture behave of ProgramCounter
+# -- Compiling entity Registro8Bit
+# -- Compiling architecture behave of Registro8Bit
+# -- Compiling entity BancoRegistros
+# -- Compiling architecture behave of BancoRegistros
+# -- Loading package pkg_mcu
+# -- Compiling entity ALU
+# -- Compiling architecture behave of ALU
+# -- Compiling entity MemoriaPrograma
+# -- Compiling architecture behave of MemoriaPrograma
+# -- Compiling entity ControlUnit
+# -- Compiling architecture behave of ControlUnit
+# -- Compiling entity Microcontrolador
+# -- Compiling architecture structural of Microcontrolador
+# -- Loading entity ProgramCounter
+# -- Loading entity MemoriaPrograma
+# -- Loading entity Registro8Bit
+# -- Loading entity ControlUnit
+# -- Loading entity BancoRegistros
+# -- Loading entity ALU
+# -- Compiling entity MemoriaDatos
+# -- Compiling architecture behave of MemoriaDatos
+# -- Compiling entity PuertosES
+# -- Compiling architecture behave of PuertosES
+# -- Compiling entity MapaMemoria
+# -- Compiling architecture behave of MapaMemoria
+# -- Compiling entity Pantallas
+# -- Compiling architecture behave of Pantallas
+# -- Compiling entity top_system
+# -- Compiling architecture structural of top_system
+# -- Loading entity reset_sync
+# -- Loading entity GeneradorEnable
+# -- Loading entity Microcontrolador
+# -- Loading entity MapaMemoria
+# -- Loading entity MemoriaDatos
+# -- Loading entity PuertosES
+# -- Loading entity Pantallas
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package pkg_mcu
+# -- Compiling entity tb_Microcontrolador
+# -- Compiling architecture sim of tb_Microcontrolador
+# -- Loading entity Microcontrolador
+# -- Compiling entity tb_top_system
+# -- Compiling architecture sim of tb_top_system
+# -- Loading entity top_system
+# vsim -quiet -t ns work.tb_Microcontrolador 
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_microcontrolador/DUT/u_alu
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_microcontrolador/DUT/u_regs
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_microcontrolador/DUT/u_regs
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_microcontrolador/DUT/u_rom
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /tb_microcontrolador/DUT/u_regs
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /tb_microcontrolador/DUT/u_regs
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 2  Instance: /tb_microcontrolador/DUT/u_alu
+# ** Note: Iteracion en modo manual: 54 ciclos
+#    Time: 94830 ns  Iteration: 0  Instance: /tb_microcontrolador
+# ** Note: Iteracion en modo automatico (luz+vent): 84 ciclos
+#    Time: 99870 ns  Iteration: 0  Instance: /tb_microcontrolador
+# ** Note: tb_Microcontrolador: 98/98 comprobaciones PASAN
+#    Time: 99870 ns  Iteration: 0  Instance: /tb_microcontrolador
+# vsim -t ns work.tb_top_system 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.pkg_mcu(body)
+# Loading work.tb_top_system(sim)
+# Loading work.top_system(structural)
+# Loading work.reset_sync(behave)
+# Loading work.generadorenable(behave)
+# Loading work.microcontrolador(structural)
+# Loading work.programcounter(behave)
+# Loading work.memoriaprograma(behave)
+# Loading work.registro8bit(behave)
+# Loading work.controlunit(behave)
+# Loading work.bancoregistros(behave)
+# Loading work.alu(behave)
+# Loading work.mapamemoria(behave)
+# Loading work.memoriadatos(behave)
+# Loading work.puertoses(behave)
+# Loading work.pantallas(behave)
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_top_system/DUT/u_ram
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /tb_top_system/DUT/u_mcu/u_alu
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_top_system/DUT/u_mcu/u_regs
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_top_system/DUT/u_mcu/u_regs
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_top_system/DUT/u_mcu/u_rom
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 2  Instance: /tb_top_system/DUT/u_mcu/u_alu
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb_top_system/DUT/u_mcu/u_regs
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb_top_system/DUT/u_mcu/u_regs
+# ** Note: T1 Reset inicial ... PASA
+#    Time: 90 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: T2 Modo manual ... PASA
+#    Time: 20090 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: T3 Automatico con sensores (GPIO) ... PASA
+#    Time: 45090 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: T4 Automatico con sensores simulados (SW4) ... PASA
+#    Time: 65090 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: T5 Vista de puertos (SW7) ... PASA
+#    Time: 70090 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: T6 Modo lento (SW8) ... PASA
+#    Time: 120590 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: T7 Reset en funcionamiento ... PASA
+#    Time: 130650 ns  Iteration: 0  Instance: /tb_top_system
+# ** Note: tb_top_system: 7/7 pruebas PASAN, 0 errores
+#    Time: 130650 ns  Iteration: 0  Instance: /tb_top_system
