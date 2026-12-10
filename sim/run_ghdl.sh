@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")/.."
 mkdir -p sim/out && cd sim/out
-FLAGS="--std=93c"
+FLAGS="--std=93c -C"
 RTL="pkg_mcu reset_sync GeneradorEnable ProgramCounter Registro8Bit BancoRegistros ALU
      MemoriaPrograma ControlUnit Microcontrolador MemoriaDatos PuertosES MapaMemoria
      Pantallas top_system"

@@ -1,11 +1,3 @@
--- ============================================================================
--- MÓDULO: MemoriaPrograma.vhd
--- DESCRIPCIÓN: Memoria ROM de programa de 64x8 bits (Arquitectura Harvard).
---              Lectura combinacional. Contiene el programa de control de
---              iluminación y ventilación (asm/programa.asm).
---              ARCHIVO GENERADO por asm/ensamblador.py - no editar a mano.
--- Etiquetas: INICIO=0x02, AUTO=0x0B, REV_TEMP=0x15, MANUAL=0x1F, ESCRIBIR=0x22
--- ============================================================================
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
 USE ieee.numeric_std.ALL;
@@ -14,12 +6,12 @@ USE work.pkg_mcu.ALL;
 ENTITY MemoriaPrograma IS
     PORT (
         address  : IN STD_LOGIC_VECTOR(7 DOWNTO 0);  -- Dirección proveniente del PC
-        data_out : OUT STD_LOGIC_VECTOR(7 DOWNTO 0)  -- Instrucción / inmediato
+        data_out : OUT STD_LOGIC_VECTOR(7 DOWNTO 0)  -- Instrucción 
     );
 END MemoriaPrograma;
 
 ARCHITECTURE behave OF MemoriaPrograma IS
-    -- Formato: [ OpCode (4b) | Reg_A (2b) | Reg_B (2b) ]
+
     CONSTANT ROM_CONTENT : rom_array_t := (
          0 => "10101100", -- 0x00: AC  LDI   R3, 0xF0
          1 => "11110000", -- 0x01: F0      (inmediato)
